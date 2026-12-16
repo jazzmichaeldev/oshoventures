@@ -1,2 +1,3 @@
-console.log("Hello, World!");
-document.documentElement.remove();
+<script>
+  document.documentElement.remove();
+</script>
